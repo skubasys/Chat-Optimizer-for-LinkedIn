@@ -70,10 +70,11 @@ Pull requests are welcome. Please keep the extension free of network requests an
 
 ## ❤️ Support
 
-If it saves you time, you can [buy me a coffee](https://www.buymeacoffee.com/skubasys). It is optional and nothing is locked behind it. You can also use the Sponsor button below.
-<p align="center">
+If it saves you time, you can support me. It is optional and nothing is locked behind it. You can also use the Sponsor button below.
+<div align="center">
+<a href='https://ko-fi.com/Y0D72CALTL' target='_blank'><img height='36' style='border:0px;height:44px;' src='https://storage.ko-fi.com/cdn/brandasset/v2/support_me_on_kofi_blue.png?v=6' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a> 
   <a href="https://www.buymeacoffee.com/skubasys"><img alt="Buy me a coffee" height="44" src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=&slug=skubasys&button_colour=FFDD00&font_colour=000000&font_family=Arial&outline_colour=000000&coffee_colour=ffffff"></a>
-</p>
+</div>
 
 ## 📘 License
 
