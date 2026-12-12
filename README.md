@@ -62,15 +62,9 @@ Full text: [PRIVACY.md](PRIVACY.md).
 - This project is not affiliated with, endorsed by or sponsored by LinkedIn. LinkedIn is a trademark of its owner.
 - LinkedIn's terms of use restrict changing how its service looks. This extension only restyles the page in your own browser, but you use it at your own discretion.
 
-## 👨🏻‍💻 Development
+## 👨🏻‍💻 Build it yourself
 
-```
-extension/        the extension (load this folder as "unpacked")
-scripts/package.sh  builds dist/chat-optimizer-for-linkedin-<version>.zip
-docs/             README images
-```
-
-Run `scripts/package.sh` to build the zip for a release or the store (needs `zip`). Bump `version` and `version_name` in `extension/manifest.json` first.
+The release zip is built unchanged from the `extension` folder. To rebuild it, run `scripts/package.sh` (needs `zip`). It writes the zip to `dist/`.
 
 Pull requests are welcome. Please keep the extension free of network requests and extra permissions.
 
