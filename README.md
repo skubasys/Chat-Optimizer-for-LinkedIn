@@ -14,8 +14,14 @@
 </p>
 
 
+> **Ever noticed how narrow LinkedIn's messages are, with half the screen wasted?**
+> I did. All the time.
 
-A small, free browser extension (Chrome and other Chromium browsers) that makes LinkedIn's messaging page easier to use. It changes how the page is laid out on your screen and nothing else.
+So here's the fix. Try this extension once and I bet you won't go back.
+
+**It also solves the drafts problem.** Switch to another chat or tab, or even close your browser. When you come back, your unsent messages are waiting in their conversations.
+
+A free browser extension for Chrome, Edge, Opera, Opera GX and other Chromium browsers that makes LinkedIn's messaging page easier to use. It only changes how the page looks and works on your own screen, and nothing is sent anywhere.
 
 <img src="docs/popup.png" alt="The extension popup with its switches" width="300">
 </div>
@@ -24,14 +30,45 @@ A small, free browser extension (Chrome and other Chromium browsers) that makes 
 
 Each feature is a switch in the popup. All are optional.
 
-| Switch | What it does |
-| --- | --- |
-| **Wider messaging** | Removes the right-hand column so the conversation list and chat get the space. The sidebar's ad stays visible as a small card you can drag anywhere (double-click its top bar to reset the position). |
-| **Fill width, extra wide** | Stretches the messaging area across the whole window. |
-| **Hide floating messages** | Hides the chat overlay at the bottom right, either on the messaging page only or everywhere. |
-| **Don't open latest chat** | The top-bar Messaging button opens the empty "New message" screen instead of the most recent conversation, so you don't open (and mark as read) a chat by accident. |
-| **Save message drafts** | Keeps unsent text for each conversation, puts it back when you return, and shows a "Draft:" line under that conversation in the list. |
+### Wider messaging
 
+Removes the right-hand column so the conversation list and chat get the space. The sidebar's ad stays visible as a small card you can drag anywhere (double-click its top bar to reset the position).
+
+<p align="center">
+<img src="docs/wider.png" alt="Wider messaging with the ad card" width="700">
+</p>
+
+### Fill width, extra wide
+
+Stretches the messaging area across the whole window.
+
+<p align="center">
+<img src="docs/ultrawide.png" alt="Messaging stretched across an ultrawide window" width="700">
+</p>
+
+### Hide floating messages
+
+Hides the chat overlay at the bottom right, either on the messaging page only or everywhere.
+
+<p align="center">
+<img src="docs/no-floating-messages.png" alt="Messaging page with the floating chat overlay hidden" width="700">
+</p>
+
+### Don't open latest chat
+
+The top-bar Messaging button opens the empty "New message" screen instead of the most recent conversation, so you don't open (and mark as read) a chat by accident.
+
+<p align="center">
+<img src="docs/new-message.png" alt="The New message screen opened from the Messaging button" width="700">
+</p>
+
+### Save message drafts
+
+Keeps unsent text for each conversation, puts it back when you return, and shows a "Draft:" line under that conversation in the list.
+
+<p align="center">
+<img src="docs/message-drafts.png" alt="Draft preview under a conversation in the list" width="700">
+</p>
 An advanced switch to hide the side panel (ad card included) is also available. Look through the popup code if you want to find out how to unlock it.
 
 Drafts are matched to conversations by the name shown in the list, so two contacts with the same name can share a draft preview.
