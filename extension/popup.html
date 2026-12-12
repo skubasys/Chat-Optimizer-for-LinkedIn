@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <label class="row">
+    <span>
+      <strong>Wider messaging</strong>
+      <small>Sidebar becomes an ad card</small>
+    </span>
+    <input type="checkbox" id="enabled" role="switch">
+    <span class="slider" aria-hidden="true"></span>
+  </label>
+
+  <!-- Advanced switch, shown only after the key sequence in popup.js has unlocked it. -->
+  <label class="row sub" id="eggRow" hidden>
+    <span>
+      <strong>Hide side panel completely</strong>
+      <small>The ad card goes too</small>
+    </span>
+    <input type="checkbox" id="hideAd" role="switch">
+    <span class="slider" aria-hidden="true"></span>
+  </label>
+
+  <label class="row">
+    <span>
+      <strong>Fill width – extra wide</strong>
+      <small>Stretches across the window</small>
+    </span>
+    <input type="checkbox" id="fillWidth" role="switch">
+    <span class="slider" aria-hidden="true"></span>
+  </label>
+
+  <label class="row">
+    <span>
+      <strong>Hide floating messages</strong>
+      <small>Hides the chat overlay</small>
+    </span>
+    <input type="checkbox" id="hideChat" role="switch">
+    <span class="slider" aria-hidden="true"></span>
+  </label>
+
+  <fieldset id="scope" class="scope" aria-label="Where to hide floating messages">
+    <label>
+      <input type="radio" name="hideChatScope" value="messaging">
+      <span>On messages page</span>
+    </label>
+    <label>
+      <input type="radio" name="hideChatScope" value="everywhere">
+      <span>Globally</span>
+    </label>
+  </fieldset>
+
+  <label class="row">
+    <span>
+      <strong>Don't open latest chat</strong>
+      <small>Messaging opens New message</small>
+    </span>
+    <input type="checkbox" id="skipLatest" role="switch">
+    <span class="slider" aria-hidden="true"></span>
+  </label>
+
+  <label class="row">
+    <span>
+      <strong>Save message drafts</strong>
+      <small>Keeps unsent text per chat</small>
+    </span>
+    <input type="checkbox" id="saveDrafts" role="switch">
+    <span class="slider" aria-hidden="true"></span>
+  </label>
+
+  <p class="report">
+    Drafts not working? <button type="button" id="report">Copy draft report</button>
+    <span id="reportStatus" role="status"></span>
+  </p>
+
+  <footer class="support">
+    <a class="coffee" href="https://www.buymeacoffee.com/skubasys" target="_blank" rel="noopener noreferrer"><img class="cup" src="icons/coffee.svg" alt="">
+      <span>
+        <strong>Buy me a coffee</strong>
+        <small>to support updates and improvements</small>
+      </span>
+    </a>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
