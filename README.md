@@ -1,10 +1,26 @@
-# Chat Optimizer for LinkedIn
+<div align="center">
+
+  <img src="extension/icons/icon128.png" alt="The extension logo" width="128">
+
+  # Chat Optimizer for LinkedIn
+<p align="center">
+  <a href="https://github.com/skubasys/Chat-Optimizer-for-LinkedIn/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/skubasys/Chat-Optimizer-for-LinkedIn?style=flat-square&color=3D5AC4"></a>
+  <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/skubasys/Chat-Optimizer-for-LinkedIn?style=flat-square&color=3D5AC4"></a>
+  <a href="https://github.com/skubasys/Chat-Optimizer-for-LinkedIn/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/skubasys/Chat-Optimizer-for-LinkedIn/total?style=flat-square&color=3D5AC4"></a>
+  <a href="https://github.com/skubasys/Chat-Optimizer-for-LinkedIn/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/skubasys/Chat-Optimizer-for-LinkedIn?style=flat-square&color=3D5AC4"></a>
+  <img alt="Manifest V3" src="https://img.shields.io/badge/manifest-v3-3D5AC4?style=flat-square">
+  <img alt="Chromium browsers" src="https://img.shields.io/badge/browser-Chrome%20%2F%20Chromium-3D5AC4?style=flat-square">
+  <img alt="No data collected" src="https://img.shields.io/badge/data%20collected-none-3D5AC4?style=flat-square">
+</p>
+
+
 
 A small, free browser extension (Chrome and other Chromium browsers) that makes LinkedIn's messaging page easier to use. It changes how the page is laid out on your screen and nothing else.
 
 <img src="docs/popup.png" alt="The extension popup with its switches" width="300">
+</div>
 
-## Features
+## ✨ Features
 
 Each feature is a switch in the popup. All are optional.
 
@@ -16,23 +32,23 @@ Each feature is a switch in the popup. All are optional.
 | **Don't open latest chat** | The top-bar Messaging button opens the empty "New message" screen instead of the most recent conversation, so you don't open (and mark as read) a chat by accident. |
 | **Save message drafts** | Keeps unsent text for each conversation, puts it back when you return, and shows a "Draft:" line under that conversation in the list. |
 
-An advanced switch is also available. Look through the code if you want to find out how to unlock it.
+An advanced switch to hide the side panel (ad card included) is also available. Look through the popup code if you want to find out how to unlock it.
 
 Drafts are matched to conversations by the name shown in the list, so two contacts with the same name can share a draft preview.
 
-## Install
+## ⬇️ Install
 
-**From the Chrome Web Store:** link will be added soon, once approved.
+**From the Chrome Web Store:** link to be added.
 
 **From this repository (no store needed):**
 
-1. Download the latest zip from the [Releases](../../releases) page and unzip it, or clone this repository and use its `extension` folder.
+1. Download the latest zip from the [Releases](../../releases/latest) page and unzip it, or clone this repository and use its `extension` folder.
 2. Open `chrome://extensions` and turn on **Developer mode**.
 3. Click **Load unpacked** and select the unzipped folder (or `extension`).
 
 There is no build step. The extension is plain JavaScript, HTML and CSS.
 
-## Privacy and permissions
+## 🔒 Privacy and permissions
 
 - The only permission is `storage` (your settings, the ad card position and, if you turn drafts on, your unsent text). It all stays in your browser and is never synced.
 - The extension makes no network requests and has no analytics. The "Buy me a coffee" button is an ordinary link that opens only when you click it.
@@ -40,13 +56,13 @@ There is no build step. The extension is plain JavaScript, HTML and CSS.
 
 Full text: [PRIVACY.md](PRIVACY.md).
 
-## Notes
+## 📝 Notes
 
 - LinkedIn changes its page markup from time to time, which can break a switch. If something stops working, please open an issue and say which switch it is. For drafts, the popup has a "Copy draft report" button (page structure only, no names or message text).
 - This project is not affiliated with, endorsed by or sponsored by LinkedIn. LinkedIn is a trademark of its owner.
 - LinkedIn's terms of use restrict changing how its service looks. This extension only restyles the page in your own browser, but you use it at your own discretion.
 
-## Development
+## 👨🏻‍💻 Development
 
 ```
 extension/        the extension (load this folder as "unpacked")
@@ -58,10 +74,13 @@ Run `scripts/package.sh` to build the zip for a release or the store (needs `zip
 
 Pull requests are welcome. Please keep the extension free of network requests and extra permissions.
 
-## Support
+## ❤️ Support
 
-If it saves you time, you can [buy me a coffee](https://www.buymeacoffee.com/skubasys). It is to support me and nothing is locked behind it.
+If it saves you time, you can [buy me a coffee](https://www.buymeacoffee.com/skubasys). It is optional and nothing is locked behind it. You can also use the Sponsor button below.
+<p align="center">
+  <a href="https://www.buymeacoffee.com/skubasys"><img alt="Buy me a coffee" height="44" src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=&slug=skubasys&button_colour=FFDD00&font_colour=000000&font_family=Arial&outline_colour=000000&coffee_colour=ffffff"></a>
+</p>
 
-## License
+## 📘 License
 
 [MIT](LICENSE)
